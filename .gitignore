@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+data/datasets/*/
+runs/
+.DS_Store
+__pycache__/
+*.sif
+*.tar
+*.lock
